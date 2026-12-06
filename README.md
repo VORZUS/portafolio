@@ -4,6 +4,8 @@
 
 Computer Science student at Universidad Politécnica Salesiana in Guayaquil, Ecuador. I build **VORZUS**, with projects in software engineering, AI and automation.
 
+[Open the live portfolio ↗](https://vorzus.github.io/portafolio/)
+
 ## Featured projects
 
 | Project | What it does |
